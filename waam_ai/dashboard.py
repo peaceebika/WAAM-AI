@@ -22,7 +22,7 @@ from waam_ai.visualization import create_prediction_comparison_figure
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL_RESULTS_PATH = ROOT / "data" / "model_results" / "model_comparison.csv"
-TRAINING_DATA_PATH = ROOT / "data" / "processed" / "combined_height_width.csv"
+TRAINING_DATA_PATH = ROOT / "data" / "training_candidates.csv"
 GEOMETRY_PAGE_PATH = "pages/geometry_prediction.py"
 RESULTS_PAGE_PATH = "pages/results_comparison.py"
 PROCESS_DEFAULTS_VERSION = 1
