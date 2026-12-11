@@ -1,0 +1,30 @@
+{
+  "model_file": "provisional_width_random_forest.joblib",
+  "model_name": "Random Forest",
+  "target_name": "width",
+  "target_column": "AvW_mm",
+  "target_definition": "Provisional equal-weight mean of 35 complete width-grid values across PH,P1,P2,P3,P4,P5,PL and W0,W1,W2,W3,W4.",
+  "features": [
+    "Voltage",
+    "Wire Feed Speed",
+    "Travel Speed (mm/min)",
+    "CTWD (mm)"
+  ],
+  "training_rows": 88,
+  "held_out_rows": 39,
+  "process_group_column": "process_group",
+  "random_state": 42,
+  "status": "PROVISIONAL_RESEARCH_TARGET_NOT_PHYSICALLY_VALIDATED",
+  "production_enabled": false,
+  "automatic_recommendations_enabled": false,
+  "scikit_learn_version": "1.9.1",
+  "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "limitations": [
+    "PH/PL and lower-plus-upper height aggregation remain unconfirmed.",
+    "W0-W4 and the 35-point equal-weight width mean remain unconfirmed.",
+    "No external validation was performed.",
+    "No interpass-temperature or ANSYS inputs were used.",
+    "The 127-row paired set is a small pilot dataset."
+  ]
+}

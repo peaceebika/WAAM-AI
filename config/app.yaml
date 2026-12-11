@@ -1,0 +1,38 @@
+process_parameters:
+  - name: Voltage
+    label: Voltage
+    unit: V
+    minimum: 12.0
+    maximum: 24.0
+    step: 0.5
+  - name: Wire Feed Speed
+    label: Wire Feed Speed
+    unit: in/min
+    minimum: 75.0
+    maximum: 400.0
+    step: 5.0
+  - name: Travel Speed (mm/min)
+    label: Travel Speed
+    unit: mm/min
+    minimum: 75.0
+    maximum: 450.0
+    step: 5.0
+  - name: CTWD (mm)
+    label: CTWD
+    unit: mm
+    minimum: 9.5
+    maximum: 20.5
+    step: 0.5
+default_process_values:
+  Voltage: 18.0
+  Wire Feed Speed: 237.5
+  Travel Speed (mm/min): 262.5
+  CTWD (mm): 15.0
+observed_training_ranges:
+  Voltage: [12.0, 17.0]
+  Wire Feed Speed: [125.0, 400.0]
+  Travel Speed (mm/min): [100.0, 400.0]
+  CTWD (mm): [10.55, 16.0]
+default_target_tolerance_mm:
+  height: 0.25
+  width: 0.25

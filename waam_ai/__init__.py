@@ -1,0 +1,2 @@
+"""WAAM-AI application foundation."""
+
